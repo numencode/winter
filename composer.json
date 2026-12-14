@@ -88,6 +88,10 @@
           "laravel/framework": {
             "on-audit": false,
             "reason": "Winter CMS 1.2 requires Laravel 9"
+          },
+          "composer/installers": {
+            "on-audit": false,
+            "reason": "Winter CMS 1.2 requires composer/installers ~1.11"
           }
         }
       }
